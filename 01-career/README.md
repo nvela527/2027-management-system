@@ -1,0 +1,2 @@
+# Career and leadership
+Use this department for leadership readiness, retail relationship development, sales analysis, event execution, communication and skills. If an account executive appointment is confirmed, adapt the first 90 days plan after agreeing on goals, role authority, budget and team expectations with leadership. Keep employer information in approved systems; these templates are generic.

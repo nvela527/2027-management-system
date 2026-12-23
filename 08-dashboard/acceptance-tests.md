@@ -1,0 +1,11 @@
+# Acceptance criteria
+- [ ] Blank starter shows Not assessed, no misleading green status or fabricated metrics.
+- [ ] A valid objective, milestone, task and KPI link correctly; deleting a parent warns about dependencies.
+- [ ] Higher/lower/range/milestone and missing-value cases pass calculation tests; zero is not missing.
+- [ ] Invalid dates, units, duplicate IDs, malformed CSVs and failed imports have clear errors and leave original data unchanged.
+- [ ] Budget calculations distinguish transfers and avoid counting a debt or savings item twice.
+- [ ] Local persistence behavior is explicitly tested across reloads; backup round-trip works.
+- [ ] Import/export warnings identify private-data risk; no private data is sent externally.
+- [ ] Controls are usable by keyboard; contrast and mobile layout are checked.
+- [ ] User can confirm or cancel destructive actions.
+- [ ] All links work; documentation explains setup, storage and limitations.
