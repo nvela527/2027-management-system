@@ -1,0 +1,17 @@
+# Local-only data; do not force-add
+.private/
+private-data/
+local-data/
+*.local.csv
+*.local.json
+*.local.md
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+build/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
